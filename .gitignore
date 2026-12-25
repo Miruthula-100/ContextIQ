@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Crawl cache & temporary files (do not commit cached webpage HTML)
+cache/*
+!cache/.gitkeep
+
+# Secrets, databases & credentials (NEVER commit real credentials!)
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.toml
+data/users.db
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated large/local artifacts if desired (keep sample/final deliverables tracked carefully)
+.DS_Store
+Thumbs.db
+.vscode/
+.pytest_cache/

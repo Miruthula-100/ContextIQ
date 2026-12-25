@@ -1,0 +1,326 @@
+{
+  "generated_at": "2026-12-25T08:28:39+00:00",
+  "validation": {
+    "scored_matches.csv": {
+      "path": "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\scored_matches.csv",
+      "rows": 10000,
+      "columns": [
+        "url",
+        "score",
+        "scored_from",
+        "reason",
+        "matched_target"
+      ],
+      "nulls": 0,
+      "scored_from_counts": {
+        "url": 9991,
+        "crawl": 7,
+        "crawl_failed": 2
+      }
+    },
+    "scored_misses.csv": {
+      "path": "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\scored_misses.csv",
+      "rows": 10000,
+      "columns": [
+        "url",
+        "score",
+        "scored_from",
+        "reason"
+      ],
+      "nulls": 0,
+      "scored_from_counts": {
+        "url": 9959,
+        "crawl": 33,
+        "crawl_failed": 8
+      }
+    },
+    "recommendations.csv": {
+      "path": "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\recommendations.csv",
+      "rows": 30,
+      "columns": [
+        "target",
+        "action",
+        "level",
+        "score",
+        "url_count",
+        "sampled_count",
+        "reason"
+      ],
+      "nulls": 0,
+      "duplicate_targets": 0
+    }
+  },
+  "match_bands": {
+    "Relevant": {
+      "urls": 8553,
+      "sampled": 160576,
+      "est_full": 1605760
+    },
+    "Review": {
+      "urls": 732,
+      "sampled": 16362,
+      "est_full": 163620
+    },
+    "Irrelevant": {
+      "urls": 715,
+      "sampled": 16187,
+      "est_full": 161870
+    }
+  },
+  "miss_bands": {
+    "Relevant": {
+      "urls": 6,
+      "sampled": 63,
+      "est_full": 630
+    },
+    "Review": {
+      "urls": 1221,
+      "sampled": 13343,
+      "est_full": 133430
+    },
+    "Irrelevant": {
+      "urls": 8773,
+      "sampled": 94986,
+      "est_full": 949860
+    }
+  },
+  "missed_opportunities_count": 15,
+  "missed_confirmed_count": 5,
+  "missed_review_count": 10,
+  "recommendations": {
+    "total": 30,
+    "add": 10,
+    "remove": 20,
+    "site": 10,
+    "section": 16,
+    "page": 4
+  },
+  "metrics": {
+    "generated_at": "2026-12-25T08:28:37+00:00",
+    "data_provenance": "Actual ContextIQ CSV outputs (20,000 log URLs; sampled_count = 1-in-10 sample)",
+    "prototype_measured_or_heuristic": {
+      "matched_urls_total": 10000,
+      "missed_urls_total": 10000,
+      "matched_sampled_traffic": 193125,
+      "matched_estimated_full_traffic": 1931250,
+      "missed_sampled_traffic": 108392,
+      "missed_estimated_full_traffic": 1083920,
+      "targeting_coverage_by_traffic": 0.6405,
+      "relevant_matched_sampled": 160576,
+      "relevant_matched_est_full": 1605760,
+      "review_matched_sampled": 16362,
+      "irrelevant_matched_sampled": 16187,
+      "irrelevant_matched_est_full": 161870,
+      "irrelevant_matched_traffic_share": 0.0838,
+      "relevant_missed_sampled": 63,
+      "relevant_missed_est_full": 630,
+      "relevant_missed_traffic_share": 0.0006,
+      "top_matched_domain": "realtor.com",
+      "top_matched_domain_traffic_share": 0.8342,
+      "match_score_mean": 64.88,
+      "match_score_median": 71.0,
+      "miss_score_mean": 21.43,
+      "miss_score_median": 19.0,
+      "actionable_recommendations_total": 30,
+      "actionable_add_count": 10,
+      "actionable_remove_count": 20,
+      "pending_human_review_count": 80,
+      "crawl_attempts_recorded": 50,
+      "crawl_success_rate": 0.8,
+      "crawl_failure_rate": 0.2,
+      "crawl_note": "live_log_present (50 attempts, 40 extracted)"
+    },
+    "requires_ground_truth_or_live_campaign": {
+      "precision": null,
+      "recall": null,
+      "f1_score": null,
+      "false_positive_rate_labeled": null,
+      "false_negative_rate_labeled": null,
+      "recommendation_acceptance_rate": null,
+      "live_ctr_or_cpa_lift": null,
+      "reason": "No ground-truth relevance labels, human review decisions, or live ad-campaign outcomes exist in this assignment."
+    },
+    "active_alerts": [
+      {
+        "metric": "top_domain_concentration",
+        "severity": "WARNING",
+        "current_value": 0.8342,
+        "threshold": 0.8,
+        "recommended_action": "Single domain dominates matched volume; monitor supply diversity and section-level quality."
+      }
+    ],
+    "scale_analysis_100m_estimate": {
+      "disclaimer": "ESTIMATED PRODUCTION ARCHITECTURE SIZING ONLY \u2014 the current local Python prototype processes 20,000 deduplicated URLs offline.",
+      "bid_requests": {
+        "total": 100000000,
+        "matched_requests_20pct": 20000000,
+        "missed_requests_80pct": 80000000,
+        "avg_qps_if_daily": 1157.4,
+        "estimated_peak_qps_3x": 3472.2
+      },
+      "deduplication_assumptions": {
+        "matched_dedup_ratio": "100:1",
+        "missed_dedup_ratio": "80:1",
+        "unique_matched_urls": 200000,
+        "unique_missed_urls": 1000000,
+        "total_unique_urls": 1200000
+      },
+      "offline_scoring": {
+        "throughput_urls_per_sec_per_core": 2000,
+        "single_core_seconds": 600.0,
+        "four_core_minutes": 2.5
+      },
+      "selective_crawling": {
+        "fraction_of_unique_missed_crawled": 0.02,
+        "selective_crawl_url_count": 20000,
+        "approx_hours_20_polite_workers": 0.42,
+        "note": "Enforces 1 req/sec/domain + cache TTL; 98%+ of URLs never crawled live."
+      },
+      "online_bid_path": {
+        "design": "In-memory prefix trie / Redis hash of approved targets (NO live ML or crawling)",
+        "target_p99_latency_ms": "< 1.0 ms"
+      },
+      "storage_estimates": {
+        "raw_uncompressed_logs_gb": 20.5,
+        "parquet_compressed_logs_gb": 3.7,
+        "url_score_cache_mb": 293.0
+      },
+      "sensitivity_total_unique_urls": {
+        "low_dedup_20_to_1": 5000000,
+        "mid_dedup_50_to_1": 2000000,
+        "base_case": 1200000
+      }
+    }
+  },
+  "crawl_summary": {
+    "generated_at": "2026-12-25T08:28:29+00:00",
+    "crawl_enabled": true,
+    "candidate_urls_identified": 4745,
+    "urls_selected_for_crawling": 50,
+    "actual_requests_attempted": 50,
+    "successful_extractions": 40,
+    "failed_requests": 9,
+    "robots_blocked_urls": 1,
+    "cache_hits": 50,
+    "status_counts": {
+      "SUCCESS": 40,
+      "BLOCKED_OR_PAYWALL": 9,
+      "SKIPPED_ROBOTS": 1
+    },
+    "crawl_duration_seconds": 0.34,
+    "max_crawl_urls": 50,
+    "max_crawl_per_domain": 3,
+    "rate_limit_seconds_per_domain": 1.0,
+    "user_agent": "ContextIQ-Bot/1.0 (+contextual-targeting-audit; educational-assignment)"
+  },
+  "content_comparison": {
+    "compared_urls_count": 40,
+    "scores_increased": 1,
+    "scores_decreased": 39,
+    "scores_unchanged": 0,
+    "avg_abs_score_difference": 18.4,
+    "classification_changed_count": 38,
+    "url_only_mean": 43.23,
+    "content_score_mean": 21.32,
+    "final_score_mean": 26.73,
+    "blend_weights": {
+      "content": 0.75,
+      "url": 0.25
+    },
+    "thresholds": {
+      "relevant": 60,
+      "irrelevant": 35
+    },
+    "examples_changed": [
+      {
+        "url": "atlanta.urbanize.city",
+        "url_only_score": 43,
+        "content_score": 14,
+        "final_score": 21,
+        "score_difference": -22,
+        "title": "Urbanize Atlanta: Commercial Real Estate Development News"
+      },
+      {
+        "url": "oldhousedreams.com",
+        "url_only_score": 43,
+        "content_score": 93,
+        "final_score": 81,
+        "score_difference": 38,
+        "title": "Old House Dreams - A collection of historic homes for those who dream."
+      },
+      {
+        "url": "jerseydigs.com",
+        "url_only_score": 43,
+        "content_score": 20,
+        "final_score": 26,
+        "score_difference": -17,
+        "title": "New Jersey Real Estate News | Jersey Digs"
+      },
+      {
+        "url": "chicago.urbanize.city",
+        "url_only_score": 43,
+        "content_score": 13,
+        "final_score": 21,
+        "score_difference": -22,
+        "title": "Urbanize Chicago: Commercial Real Estate Development News"
+      },
+      {
+        "url": "oldhousedreams.com/page/4",
+        "url_only_score": 43,
+        "content_score": 34,
+        "final_score": 34,
+        "score_difference": -9,
+        "title": "Old House Dreams - Page 4 - A collection of historic homes for those who dream."
+      },
+      {
+        "url": "storeys.com",
+        "url_only_score": 43,
+        "content_score": 24,
+        "final_score": 29,
+        "score_difference": -14,
+        "title": "Real Estate News in Canada | STOREYS"
+      },
+      {
+        "url": "atlas.taboolanews.com/new-summary-page/-3417472073082057003",
+        "url_only_score": 46,
+        "content_score": 29,
+        "final_score": 33,
+        "score_difference": -13,
+        "title": "Taboola News"
+      },
+      {
+        "url": "atlas.taboolanews.com/new-article-page/-2588656764006083588",
+        "url_only_score": 46,
+        "content_score": 29,
+        "final_score": 33,
+        "score_difference": -13,
+        "title": "Taboola News"
+      },
+      {
+        "url": "atlas.taboolanews.com/new-article-page/-5352402185817325010",
+        "url_only_score": 46,
+        "content_score": 29,
+        "final_score": 33,
+        "score_difference": -13,
+        "title": "Taboola News"
+      },
+      {
+        "url": "fox4news.com",
+        "url_only_score": 43,
+        "content_score": 16,
+        "final_score": 23,
+        "score_difference": -20,
+        "title": "FOX 4 News Dallas-Fort Worth | Local News, Weather, and Live Streams | KDFW"
+      }
+    ],
+    "disclaimer": "URL-only vs. content-score comparisons measure signal agreement and decision shifts on successfully crawled pages ONLY \u2014 NOT supervised ground-truth accuracy."
+  },
+  "charts": [
+    "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\visualizations\\01_score_distribution_match_vs_miss.png",
+    "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\visualizations\\02_relevance_band_breakdown.png",
+    "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\visualizations\\03_recommendations_add_vs_remove.png",
+    "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\visualizations\\04_recommendation_levels.png",
+    "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\visualizations\\05_top_domains_by_traffic.png",
+    "C:\\Users\\Dell\\.gemini\\antigravity\\scratch\\ContextIQ\\outputs\\visualizations\\06_feedback_monitoring_summary.png"
+  ]
+}

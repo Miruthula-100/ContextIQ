@@ -1,0 +1,16 @@
+{
+  "crawl_enabled": true,
+  "max_crawl_urls": 50,
+  "max_crawl_per_domain": 3,
+  "rate_limit_seconds_per_domain": 1.0,
+  "connect_timeout_seconds": 5.0,
+  "read_timeout_seconds": 8.0,
+  "max_retries": 2,
+  "respect_robots_txt": true,
+  "user_agent": "ContextIQ-Bot/1.0 (+contextual-targeting-audit; educational-assignment)",
+  "relevant_threshold": 60.0,
+  "irrelevant_threshold": 35.0,
+  "content_blend_weight": 0.75,
+  "url_blend_weight": 0.25,
+  "enable_semantic": false
+}

@@ -1,0 +1,102 @@
+{
+  "compared_urls_count": 40,
+  "scores_increased": 1,
+  "scores_decreased": 39,
+  "scores_unchanged": 0,
+  "avg_abs_score_difference": 18.4,
+  "classification_changed_count": 38,
+  "url_only_mean": 43.23,
+  "content_score_mean": 21.32,
+  "final_score_mean": 26.73,
+  "blend_weights": {
+    "content": 0.75,
+    "url": 0.25
+  },
+  "thresholds": {
+    "relevant": 60,
+    "irrelevant": 35
+  },
+  "examples_changed": [
+    {
+      "url": "atlanta.urbanize.city",
+      "url_only_score": 43,
+      "content_score": 14,
+      "final_score": 21,
+      "score_difference": -22,
+      "title": "Urbanize Atlanta: Commercial Real Estate Development News"
+    },
+    {
+      "url": "oldhousedreams.com",
+      "url_only_score": 43,
+      "content_score": 93,
+      "final_score": 81,
+      "score_difference": 38,
+      "title": "Old House Dreams - A collection of historic homes for those who dream."
+    },
+    {
+      "url": "jerseydigs.com",
+      "url_only_score": 43,
+      "content_score": 20,
+      "final_score": 26,
+      "score_difference": -17,
+      "title": "New Jersey Real Estate News | Jersey Digs"
+    },
+    {
+      "url": "chicago.urbanize.city",
+      "url_only_score": 43,
+      "content_score": 13,
+      "final_score": 21,
+      "score_difference": -22,
+      "title": "Urbanize Chicago: Commercial Real Estate Development News"
+    },
+    {
+      "url": "oldhousedreams.com/page/4",
+      "url_only_score": 43,
+      "content_score": 34,
+      "final_score": 34,
+      "score_difference": -9,
+      "title": "Old House Dreams - Page 4 - A collection of historic homes for those who dream."
+    },
+    {
+      "url": "storeys.com",
+      "url_only_score": 43,
+      "content_score": 24,
+      "final_score": 29,
+      "score_difference": -14,
+      "title": "Real Estate News in Canada | STOREYS"
+    },
+    {
+      "url": "atlas.taboolanews.com/new-summary-page/-3417472073082057003",
+      "url_only_score": 46,
+      "content_score": 29,
+      "final_score": 33,
+      "score_difference": -13,
+      "title": "Taboola News"
+    },
+    {
+      "url": "atlas.taboolanews.com/new-article-page/-2588656764006083588",
+      "url_only_score": 46,
+      "content_score": 29,
+      "final_score": 33,
+      "score_difference": -13,
+      "title": "Taboola News"
+    },
+    {
+      "url": "atlas.taboolanews.com/new-article-page/-5352402185817325010",
+      "url_only_score": 46,
+      "content_score": 29,
+      "final_score": 33,
+      "score_difference": -13,
+      "title": "Taboola News"
+    },
+    {
+      "url": "fox4news.com",
+      "url_only_score": 43,
+      "content_score": 16,
+      "final_score": 23,
+      "score_difference": -20,
+      "title": "FOX 4 News Dallas-Fort Worth | Local News, Weather, and Live Streams | KDFW"
+    }
+  ],
+  "disclaimer": "URL-only vs. content-score comparisons measure signal agreement and decision shifts on successfully crawled pages ONLY \u2014 NOT supervised ground-truth accuracy."
+}

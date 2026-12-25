@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-25T08:28:29+00:00",
+  "crawl_enabled": true,
+  "candidate_urls_identified": 4745,
+  "urls_selected_for_crawling": 50,
+  "actual_requests_attempted": 50,
+  "successful_extractions": 40,
+  "failed_requests": 9,
+  "robots_blocked_urls": 1,
+  "cache_hits": 50,
+  "status_counts": {
+    "SUCCESS": 40,
+    "BLOCKED_OR_PAYWALL": 9,
+    "SKIPPED_ROBOTS": 1
+  },
+  "crawl_duration_seconds": 0.34,
+  "max_crawl_urls": 50,
+  "max_crawl_per_domain": 3,
+  "rate_limit_seconds_per_domain": 1.0,
+  "user_agent": "ContextIQ-Bot/1.0 (+contextual-targeting-audit; educational-assignment)"
+}
